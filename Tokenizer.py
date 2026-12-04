@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 # 1. Setup our exact settings
 vocab_size = 5
 d_model = 4
-word_labels = ["Test", "Best", "Fuck", "Duck", "Dick"]
+word_labels = ["Test", "Best", "Luck", "Duck", "Nick"]
 
 # 2. Grab the true, uncompressed 4D weights from our layer
 torch.manual_seed(42)
